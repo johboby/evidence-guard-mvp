@@ -1,5 +1,9 @@
 # 准引用层 MVP ｜ 证据锚定的提交前核险
 
+**在线阅读**：[GitHub](https://github.com/johboby/evidence-guard-mvp) ｜ [Gitee](https://gitee.com/deepcy/evidence-guard-mvp) ｜ [GitCode](https://gitcode.com/a313136031/evidence-guard-mvp)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/evidence-guard-mvp/wiki)
+
+
 > 只回答一个问题：**这句话能不能被逐字回溯到一条现行有效的一手依据**。
 > 不做法律或医疗判断，不替代执业判断，不构成提交许可。
 
@@ -79,3 +83,17 @@ reports/                   运行产物：核验报告 .md/.json、披露清单 
 - **人工逐条签署**：每条 finding 都带 `human_signoff` 字段，监管若要求人工签署，台账可直接作为签署底稿。
 - **数据与保密**：文本仅在本机/私有部署内处理，不出域；单文件 HTML 亦为纯前端，无外部请求。
 - **不成立条件监测**：权威库不开放或更新滞后时，四级结论只对库内快照负责；监管若最终只认人工签署，本产品退化为签署底稿生成与统计，仍可留用。
+
+## 相关项目
+
+- [evidence-verification-mvp](https://github.com/johboby/evidence-verification-mvp) — 核查结论是否有据、口径是否一致
+- [a-rsi-deliverables](https://github.com/johboby/a-rsi-deliverables) — 审计式研究交付归档与 AuditStudio MVP
+- [compliance-layer-mvp](https://github.com/johboby/compliance-layer-mvp) — 水印、披露、溯源、政策内嵌的合规能力原型
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/evidence-guard-mvp/issues)，或通过邮箱/微信联系
