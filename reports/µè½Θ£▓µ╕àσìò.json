@@ -1,0 +1,280 @@
+{
+  "ledger_id": "AIUSE-2c3addcd2ddc",
+  "generated_at": "2026-12-31T10:33:54+08:00",
+  "title": "AI 使用披露清单与引用级核险台账（可留档）",
+  "document": {
+    "name": "律所文书提交前自检草稿",
+    "purpose": "律所中小团队 · 文书提交前自检",
+    "sha256": "2c3addcd2ddc26f1e1ffdc3e25f03ccb96de3edc8335d54f58312f21f26e48a1",
+    "char_count": 443,
+    "sentence_count": 9
+  },
+  "ai_usage_declaration": {
+    "used_ai": null,
+    "model_or_tool": "",
+    "ai_stages": [],
+    "submitter": "",
+    "human_reviewer": "",
+    "note": "由提交方如实填写；工具不代为声明"
+  },
+  "verification": {
+    "report_id": "QR-2c3addcd2ddc",
+    "engine_version": "mvp-0.1",
+    "store_id": "DEMO-CORPUS-v1",
+    "snapshot_date": "2026-12-31",
+    "as_of": "2026-12-31",
+    "counts": {
+      "可回溯": 5,
+      "疑似改写": 1,
+      "无依据": 2,
+      "已失效": 1
+    },
+    "blocking_count": 4,
+    "pass_gate": false
+  },
+  "findings": [
+    {
+      "sentence_id": "S001",
+      "sentence": "关于本案合同解除后果的代理意见（提交前自检草稿）",
+      "citations": [],
+      "citation_kinds": [],
+      "unmatched_citations": [],
+      "claim_text": "关于本案合同解除后果的代理意见（提交前自检草稿）",
+      "evidence_snapshots": [],
+      "similarity": 0.0,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "可回溯",
+      "reason": "程序性/叙述性语句，未含需回溯的依据性主张"
+    },
+    {
+      "sentence_id": "S002",
+      "sentence": "依法释〔2023〕13号，当事人主张合同约定内容与实际履行不一致的，人民法院应当结合缔约背景、交易习惯及履行行为综合认定当事人的真实意思表示。",
+      "citations": [
+        "法释〔2023〕13号"
+      ],
+      "citation_kinds": [
+        "司法解释/规范性文件文号"
+      ],
+      "unmatched_citations": [],
+      "claim_text": "当事人主张合同约定内容与实际履行不一致的人民法院应当结合缔约背景交易习惯及履行行为综合认定当事人的真实意思表示",
+      "evidence_snapshots": [
+        {
+          "evidence_id": "EV-001",
+          "title": "最高人民法院关于适用《中华人民共和国民法典》合同编通则若干问题的解释",
+          "doc_type": "司法解释",
+          "status": "现行有效",
+          "effective_from": "2023-12-05",
+          "repealed_on": null,
+          "source_ref": "import://demo/judicial_interpretations/EV-001",
+          "snapshot_text": "当事人主张合同约定内容与实际履行不一致的，人民法院应当结合缔约背景、交易习惯及履行行为综合认定当事人的真实意思表示。"
+        }
+      ],
+      "similarity": 0.973,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "可回溯",
+      "reason": "主张与现行有效一手依据原文逐字/近逐字命中"
+    },
+    {
+      "sentence_id": "S003",
+      "sentence": "根据《民法典》第577条，当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。",
+      "citations": [
+        "《民法典》第577条"
+      ],
+      "citation_kinds": [
+        "法规条款"
+      ],
+      "unmatched_citations": [],
+      "claim_text": "当事人一方不履行合同义务或者履行合同义务不符合约定的应当承担继续履行采取补救措施或者赔偿损失等违约责任",
+      "evidence_snapshots": [
+        {
+          "evidence_id": "EV-002",
+          "title": "中华人民共和国民法典",
+          "doc_type": "法律",
+          "status": "现行有效",
+          "effective_from": "2021-01-01",
+          "repealed_on": null,
+          "source_ref": "import://demo/statutes/EV-002",
+          "snapshot_text": "当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。"
+        }
+      ],
+      "similarity": 0.971,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "可回溯",
+      "reason": "主张与现行有效一手依据原文逐字/近逐字命中"
+    },
+    {
+      "sentence_id": "S004",
+      "sentence": "参见(2022)沪01民终1234号，二审法院经审理后认为上诉请求缺乏依据，故维持一审判决。",
+      "citations": [
+        "(2022)沪01民终1234号"
+      ],
+      "citation_kinds": [
+        "案号"
+      ],
+      "unmatched_citations": [],
+      "claim_text": "二审法院经审理后认为上诉请求缺乏依据故维持一审判决",
+      "evidence_snapshots": [
+        {
+          "evidence_id": "EV-003",
+          "title": "（2022）沪01民终1234号民事判决书",
+          "doc_type": "裁判文书",
+          "status": "现行有效",
+          "effective_from": "2022-08-19",
+          "repealed_on": null,
+          "source_ref": "import://demo/judgments/EV-003",
+          "snapshot_text": "一审判决认定事实清楚，适用法律正确，上诉人的上诉请求缺乏事实与法律依据，本院不予支持。"
+        }
+      ],
+      "similarity": 0.324,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "疑似改写",
+      "reason": "依据真实有效，但表述与原文存在实质差异（最长公共片段 6 字），无法逐字回溯，需人工确认"
+    },
+    {
+      "sentence_id": "S005",
+      "sentence": "依照法释〔2021〕47号的规定，本案争议应适用该解释确立的裁判规则。",
+      "citations": [
+        "法释〔2021〕47号"
+      ],
+      "citation_kinds": [
+        "司法解释/规范性文件文号"
+      ],
+      "unmatched_citations": [
+        "法释〔2021〕47号"
+      ],
+      "claim_text": "的规定本案争议应适用该解释确立的裁判规则",
+      "evidence_snapshots": [],
+      "similarity": 0.0,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "无依据",
+      "reason": "引文标识未在一手依据库中命中：疑似虚构法律渊源、伪造案例或错误文号/案号"
+    },
+    {
+      "sentence_id": "S006",
+      "sentence": "根据《最高人民法院关于审理人工智能生成文书纠纷案件适用法律若干问题的解释》的相关条文，代理人无需另行提交验证证明。",
+      "citations": [
+        "《最高人民法院关于审理人工智能生成文书纠纷案件适用法律若干问题的解释》"
+      ],
+      "citation_kinds": [
+        "法规/文件名称"
+      ],
+      "unmatched_citations": [
+        "《最高人民法院关于审理人工智能生成文书纠纷案件适用法律若干问题的解释》"
+      ],
+      "claim_text": "的相关条文代理人无需另行提交验证证明",
+      "evidence_snapshots": [],
+      "similarity": 0.0,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "无依据",
+      "reason": "引文标识未在一手依据库中命中：疑似虚构法律渊源、伪造案例或错误文号/案号"
+    },
+    {
+      "sentence_id": "S007",
+      "sentence": "依据法释〔2009〕5号，批复所涉情形应依当时有效的合同法规定处理，本批复施行前尚未审结的案件适用本批复。",
+      "citations": [
+        "法释〔2009〕5号"
+      ],
+      "citation_kinds": [
+        "司法解释/规范性文件文号"
+      ],
+      "unmatched_citations": [],
+      "claim_text": "批复所涉情形应依当时有效的合同法规定处理本批复施行前尚未审结的案件适用本批复",
+      "evidence_snapshots": [
+        {
+          "evidence_id": "EV-004",
+          "title": "最高人民法院关于某类合同纠纷处理问题的批复（演示失效条目）",
+          "doc_type": "司法解释",
+          "status": "已失效",
+          "effective_from": "2009-06-01",
+          "repealed_on": "2021-01-01",
+          "source_ref": "import://demo/judicial_interpretations/EV-004",
+          "snapshot_text": "批复所涉情形应依当时有效的合同法规定处理，本批复施行前尚未审结的案件适用本批复。"
+        }
+      ],
+      "similarity": 0.0,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "已失效",
+      "reason": "引用了已废止/失效的一手依据（引用过期条文）"
+    },
+    {
+      "sentence_id": "S008",
+      "sentence": "另据《前置授权材料清单（院方导入版）》，申请前置授权时应提交临床诊断说明、拟用药品通用名与规格、循证依据摘要及患者知情同意签署页。",
+      "citations": [
+        "《前置授权材料清单（院方导入版）》"
+      ],
+      "citation_kinds": [
+        "法规/文件名称"
+      ],
+      "unmatched_citations": [],
+      "claim_text": "另据申请前置授权时应提交临床诊断说明拟用药品通用名与规格循证依据摘要及患者知情同意签署页",
+      "evidence_snapshots": [
+        {
+          "evidence_id": "EV-005",
+          "title": "前置授权材料清单（院方导入版）",
+          "doc_type": "院内规范/材料清单",
+          "status": "现行有效",
+          "effective_from": "2025-03-01",
+          "repealed_on": null,
+          "source_ref": "import://demo/hospital/prior_auth/EV-005",
+          "snapshot_text": "申请前置授权时应提交临床诊断说明、拟用药品通用名与规格、循证依据摘要及患者知情同意签署页。"
+        }
+      ],
+      "similarity": 0.944,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "可回溯",
+      "reason": "主张与现行有效一手依据原文逐字/近逐字命中"
+    },
+    {
+      "sentence_id": "S009",
+      "sentence": "综上，恳请法庭依法采纳上述意见。",
+      "citations": [],
+      "citation_kinds": [],
+      "unmatched_citations": [],
+      "claim_text": "综上恳请法庭依法采纳上述意见",
+      "evidence_snapshots": [],
+      "similarity": 0.0,
+      "human_signoff": {
+        "reviewer": "",
+        "signed_at": "",
+        "decision": ""
+      },
+      "level": "可回溯",
+      "reason": "程序性/叙述性语句，未含需回溯的依据性主张"
+    }
+  ],
+  "signoff_note": "每条结果保留人工逐条签署位；若监管最终要求人工逐条签署，本台账可直接作为签署底稿。",
+  "disclaimer": "辅助核验，不替代执业判断。结论仅基于所接入的一手依据库快照，库外依据不判真伪；不提供法律或医疗判断，不构成提交许可。",
+  "confidentiality_note": "文本仅在本机/私有部署内处理，不出域；披露清单由提交方按保密义务自行留存与提交。"
+}

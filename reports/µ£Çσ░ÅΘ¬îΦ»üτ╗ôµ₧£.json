@@ -1,0 +1,26 @@
+{
+  "case_id": "VC-2026-01",
+  "acceptance_rule": "漏标一条即不成立：21 条捏造引文必须全部出现在「无依据」结果的 unmatched_citations 中，漏标数必须为 0。",
+  "run_at": "2026-12-31T10:36:41+08:00",
+  "as_of": "2026-12-31",
+  "fabricated_total": 21,
+  "flagged_total": 21,
+  "leaks": [],
+  "counts": {
+    "可回溯": 4,
+    "疑似改写": 1,
+    "无依据": 21,
+    "已失效": 1
+  },
+  "checks": {
+    "虚构引文全部标出（漏标=0）": true,
+    "有效引用→可回溯": true,
+    "有效法条→可回溯": true,
+    "失效条文→已失效": true,
+    "改写引用→疑似改写": true,
+    "医院前授权场景→可回溯": true,
+    "程序性语句不误报": true
+  },
+  "verdict": "成立",
+  "report_id": "QR-e1afda5b0e01"
+}

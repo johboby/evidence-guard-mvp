@@ -1,0 +1,68 @@
+{
+  "store_id": "DEMO-CORPUS-v1",
+  "snapshot_date": "2026-12-31",
+  "provenance_note": "演示用本地快照库。条目元数据用于演示「一手依据库」的接口形状，text 为接入方导入的原文片段样本（含合成样本）。接入真实权威库后，判定结论才具备业务效力；本库不用于法律或医疗判断。",
+  "adapter": "LocalJsonAdapter（可替换为权威数据库 adapter，需实现 list_items() 返回同形状条目）",
+  "items": [
+    {
+      "id": "EV-001",
+      "title": "最高人民法院关于适用《中华人民共和国民法典》合同编通则若干问题的解释",
+      "doc_type": "司法解释",
+      "status": "现行有效",
+      "effective_from": "2023-12-05",
+      "repealed_on": null,
+      "citation_keys": ["法释〔2023〕13号", "《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释》", "《民法典合同编通则解释》"],
+      "text": "当事人主张合同约定内容与实际履行不一致的，人民法院应当结合缔约背景、交易习惯及履行行为综合认定当事人的真实意思表示。",
+      "source_ref": "import://demo/judicial_interpretations/EV-001",
+      "checksum": "demo-8f3a21"
+    },
+    {
+      "id": "EV-002",
+      "title": "中华人民共和国民法典",
+      "doc_type": "法律",
+      "status": "现行有效",
+      "effective_from": "2021-01-01",
+      "repealed_on": null,
+      "citation_keys": ["《中华人民共和国民法典》第577条", "《民法典》第577条", "《中华人民共和国民法典》", "《民法典》"],
+      "text": "当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。",
+      "source_ref": "import://demo/statutes/EV-002",
+      "checksum": "demo-1c90d7"
+    },
+    {
+      "id": "EV-003",
+      "title": "（2022）沪01民终1234号民事判决书",
+      "doc_type": "裁判文书",
+      "status": "现行有效",
+      "effective_from": "2022-08-19",
+      "repealed_on": null,
+      "citation_keys": ["（2022）沪01民终1234号", "(2022)沪01民终1234号"],
+      "text": "一审判决认定事实清楚，适用法律正确，上诉人的上诉请求缺乏事实与法律依据，本院不予支持。",
+      "source_ref": "import://demo/judgments/EV-003",
+      "checksum": "demo-44b0ce"
+    },
+    {
+      "id": "EV-004",
+      "title": "最高人民法院关于某类合同纠纷处理问题的批复（演示失效条目）",
+      "doc_type": "司法解释",
+      "status": "已失效",
+      "effective_from": "2009-06-01",
+      "repealed_on": "2021-01-01",
+      "citation_keys": ["法释〔2009〕5号", "《最高人民法院关于某类合同纠纷处理问题的批复》"],
+      "text": "批复所涉情形应依当时有效的合同法规定处理，本批复施行前尚未审结的案件适用本批复。",
+      "source_ref": "import://demo/judicial_interpretations/EV-004",
+      "checksum": "demo-7ad219"
+    },
+    {
+      "id": "EV-005",
+      "title": "前置授权材料清单（院方导入版）",
+      "doc_type": "院内规范/材料清单",
+      "status": "现行有效",
+      "effective_from": "2025-03-01",
+      "repealed_on": null,
+      "citation_keys": ["《前置授权材料清单（院方导入版）》"],
+      "text": "申请前置授权时应提交临床诊断说明、拟用药品通用名与规格、循证依据摘要及患者知情同意签署页。",
+      "source_ref": "import://demo/hospital/prior_auth/EV-005",
+      "checksum": "demo-2e61f4"
+    }
+  ]
+}
