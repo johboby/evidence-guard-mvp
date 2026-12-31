@@ -1,7 +1,7 @@
 # 准引用层 MVP ｜ 证据锚定的提交前核险
 
 **在线阅读**：[GitHub](https://github.com/johboby/evidence-guard-mvp) ｜ [Gitee](https://gitee.com/deepcy/evidence-guard-mvp) ｜ [GitCode](https://gitcode.com/a313136031/evidence-guard-mvp)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/evidence-guard-mvp/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 
 > 只回答一个问题：**这句话能不能被逐字回溯到一条现行有效的一手依据**。
